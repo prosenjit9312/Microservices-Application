@@ -1,11 +1,11 @@
 variable "acrs" {
   type = map(object({
-    name                = string
-    resource_group_name = string
-    location            = string
-    sku                 = string
-    admin_enabled       = bool
-    public_access       = optional(bool)
-    tags                = map(string)
+    name                          = string
+    resource_group_name           = string
+    location                      = string
+    sku                           = string
+    admin_enabled                 = bool
+    public_network_access_enabled = bool
+    tags                          = map(string)
   }))
 }
